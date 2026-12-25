@@ -15,31 +15,31 @@ I'm currently pursuing an M.Tech in Network Engineering and exploring the inters
 
 My work has focused on application security, vulnerability assessments, penetration testing, and custom security tooling.
 
-<h2 align="center">Technologies and tools</h2>
+## Technologies and tools
 
 <h3 align="center">Languages</h3>
 <p align="center">
-  <img src="./assets/go.svg" height="32" alt="Go" />
-  <img src="./assets/python.svg" height="32" alt="Python" />
-  <img src="./assets/javascript.svg" height="32" alt="JavaScript" />
-  <img src="./assets/typescript.svg" height="32" alt="TypeScript" />
-  <img src="./assets/bash.svg" height="32" alt="Bash" />
+  <img src="./assets/go.svg" height="40" alt="Go" />
+  <img src="./assets/python.svg" height="40" alt="Python" />
+  <img src="./assets/javascript.svg" height="40" alt="JavaScript" />
+  <img src="./assets/typescript.svg" height="40" alt="TypeScript" />
+  <img src="./assets/bash.svg" height="40" alt="Bash" />
 </p>
 
 <h3 align="center">Security</h3>
 <p align="center">
-  <img src="./assets/burp-suite.svg" height="32" alt="Burp Suite" />
-  <img src="./assets/nmap.svg" height="32" alt="Nmap" />
-  <img src="./assets/wireshark.svg" height="32" alt="Wireshark" />
-  <img src="./assets/owasp-zap.svg" height="32" alt="OWASP ZAP" />
+  <img src="./assets/burp-suite.svg" height="40" alt="Burp Suite" />
+  <img src="./assets/nmap.svg" height="40" alt="Nmap" />
+  <img src="./assets/wireshark.svg" height="40" alt="Wireshark" />
+  <img src="./assets/owasp-zap.svg" height="40" alt="OWASP ZAP" />
 </p>
 
 <h3 align="center">Systems and infrastructure</h3>
 <p align="center">
-  <img src="./assets/linux.svg" height="32" alt="Linux" />
-  <img src="./assets/docker.svg" height="32" alt="Docker" />
-  <img src="./assets/git.svg" height="32" alt="Git" />
-  <img src="./assets/wsl.svg" height="32" alt="WSL" />
+  <img src="./assets/linux.svg" height="40" alt="Linux" />
+  <img src="./assets/docker.svg" height="40" alt="Docker" />
+  <img src="./assets/git.svg" height="40" alt="Git" />
+  <img src="./assets/wsl.svg" height="40" alt="WSL" />
 </p>
 
 ## Current focus
@@ -63,8 +63,8 @@ For my M.Tech in Network Engineering, I'm exploring how game theory can guide au
     <img width="340" alt="GitHub activity overview: stars, commits, pull requests, and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ama1rs&amp;theme=github&amp;hide_logo=true&amp;bg_color=E6DCC8&amp;title_color=304F60&amp;text_color=0D1117&amp;icon_color=315C45&amp;border_color=5687A8" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Ama1rs&amp;card_width=340&amp;card_height=272&amp;disable_animations=true&amp;background=0D1117&amp;border=5687A8&amp;stroke=5687A8&amp;ring=D6A56C&amp;fire=D6A56C&amp;currStreakNum=E6DCC8&amp;sideNums=E6DCC8&amp;currStreakLabel=79A88B&amp;sideLabels=79A88B&amp;dates=E6DCC8" />
-    <img width="340" alt="GitHub contributions and streaks" src="https://streak-stats.demolab.com/?user=Ama1rs&amp;card_width=340&amp;card_height=272&amp;disable_animations=true&amp;background=E6DCC8&amp;border=5687A8&amp;stroke=5687A8&amp;ring=8D552B&amp;fire=8D552B&amp;currStreakNum=0D1117&amp;sideNums=0D1117&amp;currStreakLabel=315C45&amp;sideLabels=315C45&amp;dates=304F60" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Ama1rs&amp;card_width=340&amp;card_height=272&amp;disable_animations=true&amp;hide_total_contributions=true&amp;background=0D1117&amp;border=5687A8&amp;stroke=5687A8&amp;ring=D6A56C&amp;fire=D6A56C&amp;currStreakNum=E6DCC8&amp;sideNums=E6DCC8&amp;currStreakLabel=79A88B&amp;sideLabels=79A88B&amp;dates=E6DCC8" />
+    <img width="340" alt="Current and longest GitHub contribution streaks" src="https://streak-stats.demolab.com/?user=Ama1rs&amp;card_width=340&amp;card_height=272&amp;disable_animations=true&amp;hide_total_contributions=true&amp;background=E6DCC8&amp;border=5687A8&amp;stroke=5687A8&amp;ring=8D552B&amp;fire=8D552B&amp;currStreakNum=0D1117&amp;sideNums=0D1117&amp;currStreakLabel=315C45&amp;sideLabels=315C45&amp;dates=304F60" />
   </picture>
 </p>
 
