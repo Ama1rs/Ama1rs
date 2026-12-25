@@ -19,27 +19,27 @@ My work has focused on application security, vulnerability assessments, penetrat
 
 <h3 align="center">Languages</h3>
 <p align="center">
-  <img src="./assets/go.svg" height="40" alt="Go" />
-  <img src="./assets/python.svg" height="40" alt="Python" />
-  <img src="./assets/javascript.svg" height="40" alt="JavaScript" />
-  <img src="./assets/typescript.svg" height="40" alt="TypeScript" />
-  <img src="./assets/bash.svg" height="40" alt="Bash" />
+  <img src="./assets/go.svg" width="86" height="40" alt="Go" />
+  <img src="./assets/python.svg" width="134" height="40" alt="Python" />
+  <img src="./assets/javascript.svg" width="170" height="40" alt="JavaScript" />
+  <img src="./assets/typescript.svg" width="174" height="40" alt="TypeScript" />
+  <img src="./assets/bash.svg" width="110" height="40" alt="Bash" />
 </p>
 
 <h3 align="center">Security</h3>
 <p align="center">
-  <img src="./assets/burp-suite.svg" height="40" alt="Burp Suite" />
-  <img src="./assets/nmap.svg" height="40" alt="Nmap" />
-  <img src="./assets/wireshark.svg" height="40" alt="Wireshark" />
-  <img src="./assets/owasp-zap.svg" height="40" alt="OWASP ZAP" />
+  <img src="./assets/burp-suite.svg" width="174" height="40" alt="Burp Suite" />
+  <img src="./assets/nmap.svg" width="122" height="40" alt="Nmap" />
+  <img src="./assets/wireshark.svg" width="166" height="40" alt="Wireshark" />
+  <img src="./assets/owasp-zap.svg" width="190" height="40" alt="OWASP ZAP" />
 </p>
 
 <h3 align="center">Systems and infrastructure</h3>
 <p align="center">
-  <img src="./assets/linux.svg" height="40" alt="Linux" />
-  <img src="./assets/docker.svg" height="40" alt="Docker" />
-  <img src="./assets/git.svg" height="40" alt="Git" />
-  <img src="./assets/wsl.svg" height="40" alt="WSL" />
+  <img src="./assets/linux.svg" width="114" height="40" alt="Linux" />
+  <img src="./assets/docker.svg" width="134" height="40" alt="Docker" />
+  <img src="./assets/git.svg" width="86" height="40" alt="Git" />
+  <img src="./assets/wsl.svg" width="106" height="40" alt="WSL" />
 </p>
 
 ## Current focus
