@@ -57,14 +57,16 @@ For my M.Tech in Network Engineering, I'm exploring how game theory can guide au
 
 ## GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ama1rs&amp;theme=github_dark&amp;hide_logo=true&amp;bg_color=0D1117&amp;title_color=D6A56C&amp;text_color=E6DCC8&amp;icon_color=79A88B&amp;border_color=5687A8" />
-  <img width="280" alt="GitHub activity overview: stars, commits, pull requests, and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ama1rs&amp;theme=github&amp;hide_logo=true&amp;bg_color=E6DCC8&amp;title_color=304F60&amp;text_color=0D1117&amp;icon_color=315C45&amp;border_color=5687A8" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Ama1rs&amp;card_width=440&amp;disable_animations=true&amp;background=0D1117&amp;border=5687A8&amp;stroke=5687A8&amp;ring=D6A56C&amp;fire=D6A56C&amp;currStreakNum=E6DCC8&amp;sideNums=E6DCC8&amp;currStreakLabel=79A88B&amp;sideLabels=79A88B&amp;dates=E6DCC8" />
-  <img width="370" alt="GitHub contributions and streaks" src="https://streak-stats.demolab.com/?user=Ama1rs&amp;card_width=440&amp;disable_animations=true&amp;background=E6DCC8&amp;border=5687A8&amp;stroke=5687A8&amp;ring=8D552B&amp;fire=8D552B&amp;currStreakNum=0D1117&amp;sideNums=0D1117&amp;currStreakLabel=315C45&amp;sideLabels=315C45&amp;dates=304F60" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ama1rs&amp;theme=github_dark&amp;hide_logo=true&amp;bg_color=0D1117&amp;title_color=D6A56C&amp;text_color=E6DCC8&amp;icon_color=79A88B&amp;border_color=5687A8" />
+    <img width="340" alt="GitHub activity overview: stars, commits, pull requests, and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ama1rs&amp;theme=github&amp;hide_logo=true&amp;bg_color=E6DCC8&amp;title_color=304F60&amp;text_color=0D1117&amp;icon_color=315C45&amp;border_color=5687A8" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Ama1rs&amp;card_width=340&amp;card_height=272&amp;disable_animations=true&amp;background=0D1117&amp;border=5687A8&amp;stroke=5687A8&amp;ring=D6A56C&amp;fire=D6A56C&amp;currStreakNum=E6DCC8&amp;sideNums=E6DCC8&amp;currStreakLabel=79A88B&amp;sideLabels=79A88B&amp;dates=E6DCC8" />
+    <img width="340" alt="GitHub contributions and streaks" src="https://streak-stats.demolab.com/?user=Ama1rs&amp;card_width=340&amp;card_height=272&amp;disable_animations=true&amp;background=E6DCC8&amp;border=5687A8&amp;stroke=5687A8&amp;ring=8D552B&amp;fire=8D552B&amp;currStreakNum=0D1117&amp;sideNums=0D1117&amp;currStreakLabel=315C45&amp;sideLabels=315C45&amp;dates=304F60" />
+  </picture>
+</p>
 
 ### Contribution snake
 
