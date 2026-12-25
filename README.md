@@ -15,19 +15,32 @@ I'm currently pursuing an M.Tech in Network Engineering and exploring the inters
 
 My work has focused on application security, vulnerability assessments, penetration testing, and custom security tooling.
 
-## Technologies and tools
+<h2 align="center">Technologies and tools</h2>
 
-**Languages**
+<h3 align="center">Languages</h3>
+<p align="center">
+  <img src="./assets/go.svg" height="32" alt="Go" />
+  <img src="./assets/python.svg" height="32" alt="Python" />
+  <img src="./assets/javascript.svg" height="32" alt="JavaScript" />
+  <img src="./assets/typescript.svg" height="32" alt="TypeScript" />
+  <img src="./assets/bash.svg" height="32" alt="Bash" />
+</p>
 
-![Go](./assets/go.svg) ![Python](./assets/python.svg) ![JavaScript](./assets/javascript.svg) ![TypeScript](./assets/typescript.svg) ![Bash](./assets/bash.svg)
+<h3 align="center">Security</h3>
+<p align="center">
+  <img src="./assets/burp-suite.svg" height="32" alt="Burp Suite" />
+  <img src="./assets/nmap.svg" height="32" alt="Nmap" />
+  <img src="./assets/wireshark.svg" height="32" alt="Wireshark" />
+  <img src="./assets/owasp-zap.svg" height="32" alt="OWASP ZAP" />
+</p>
 
-**Security**
-
-![Burp Suite](./assets/burp-suite.svg) ![Nmap](./assets/nmap.svg) ![Wireshark](./assets/wireshark.svg) ![OWASP ZAP](./assets/owasp-zap.svg)
-
-**Systems and infrastructure**
-
-![Linux](./assets/linux.svg) ![Docker](./assets/docker.svg) ![Git](./assets/git.svg) ![WSL](./assets/wsl.svg)
+<h3 align="center">Systems and infrastructure</h3>
+<p align="center">
+  <img src="./assets/linux.svg" height="32" alt="Linux" />
+  <img src="./assets/docker.svg" height="32" alt="Docker" />
+  <img src="./assets/git.svg" height="32" alt="Git" />
+  <img src="./assets/wsl.svg" height="32" alt="WSL" />
+</p>
 
 ## Current focus
 
@@ -42,12 +55,6 @@ My work has focused on application security, vulnerability assessments, penetrat
 
 For my M.Tech in Network Engineering, I'm exploring how game theory can guide automated penetration testing. My research looks at Bayesian inference and adaptive decision-making, with high-concurrency execution in Go.
 
-## Selected projects
-
-- **[Uni Study App](https://github.com/Ama1rs/uni_study_app)** — A Tauri study workspace with course planning, notes, and local AI. I also hardened its webview Content Security Policy.
-- **[Health Monitor Digital Twin](https://github.com/Ama1rs/health-monitor-digital-twin)** — A Three.js dashboard that visualises ESP8266 wearable telemetry over Web Serial, with a mock mode for demos without hardware.
-- **[Patient Safety Sentinel](https://github.com/Ama1rs/Patient_safety_sentinel)** — A desktop research prototype with a Rust page metadata extractor and a dashboard that uses sample data.
-
 ## GitHub activity
 
 <picture>
@@ -59,14 +66,12 @@ For my M.Tech in Network Engineering, I'm exploring how game theory can guide au
   <img width="370" alt="GitHub contributions and streaks" src="https://streak-stats.demolab.com/?user=Ama1rs&amp;card_width=440&amp;disable_animations=true&amp;background=E6DCC8&amp;border=5687A8&amp;stroke=5687A8&amp;ring=8D552B&amp;fire=8D552B&amp;currStreakNum=0D1117&amp;sideNums=0D1117&amp;currStreakLabel=315C45&amp;sideLabels=315C45&amp;dates=304F60" />
 </picture>
 
-<details>
-  <summary>Contribution snake</summary>
+### Contribution snake
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
-    <img alt="Amber pixel snake moving through the contribution calendar" src="./assets/snake-light.svg" />
-  </picture>
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+  <img alt="Amber pixel snake moving through the contribution calendar" src="./assets/snake-light.svg" />
+</picture>
 
 ## Connect
 
