@@ -20,6 +20,8 @@ My work has focused on application security, vulnerability assessments, penetrat
 <h3 align="center">Languages</h3>
 <p align="center">
   <img src="./assets/go.svg" width="61" height="28" alt="Go" />
+  <img src="./assets/c.svg" width="51" height="28" alt="C" />
+  <img src="./assets/cpp.svg" width="73" height="28" alt="C++" />
   <img src="./assets/python.svg" width="94" height="28" alt="Python" />
   <img src="./assets/javascript.svg" width="119" height="28" alt="JavaScript" />
   <img src="./assets/typescript.svg" width="122" height="28" alt="TypeScript" />
